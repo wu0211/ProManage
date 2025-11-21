@@ -1,0 +1,5 @@
+{
+  "name": "ProManage AI - 企业项目管理系统",
+  "description": "一个全面的项目管理仪表板，跟踪预算、开发和采购进度，具有 Gemini AI 驱动的风险分析和周报功能。",
+  "requestFramePermissions": []
+}
