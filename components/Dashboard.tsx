@@ -171,7 +171,8 @@ export const Dashboard: React.FC<DashboardProps> = ({ projects }) => {
         {/* Status Distribution */}
         <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col">
           <h3 className="text-lg font-bold text-gray-800 mb-2">项目状态分布</h3>
-          <div className="h-80 w-full relative flex-1">
+          {/* Removed flex-1 and ensured explicit height for mobile compatibility */}
+          <div className="h-80 w-full relative">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
                 <Pie

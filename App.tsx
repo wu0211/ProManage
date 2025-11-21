@@ -190,7 +190,8 @@ function App() {
           </button>
         </nav>
 
-        <div className="absolute bottom-0 w-full p-4">
+        {/* AI Assistant Removed as requested */}
+        {/* <div className="absolute bottom-0 w-full p-4">
             <div className="bg-gradient-to-br from-indigo-600 to-purple-600 rounded-xl p-4 text-white hidden lg:block">
                 <div className="flex items-center gap-2 mb-2">
                     <Sparkles size={16} />
@@ -205,7 +206,7 @@ function App() {
                     {isAiLoading ? '思考中...' : '生成周报'}
                 </button>
             </div>
-        </div>
+        </div> */}
       </aside>
 
       {/* Main Content */}
